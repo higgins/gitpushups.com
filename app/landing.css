@@ -274,6 +274,7 @@ h2.page-heading { font-size: clamp(29px, 3.2vw, 39px); }
   .monthly-press-post { margin-block: 18px 28px; }
 }
 .monthly-press-issue { display: block; border: 1px solid var(--rule); border-radius: 12px; padding: 24px; background: #fffcf8; }
+.monthly-press-issue + .monthly-press-issue { margin-top: 24px; }
 .monthly-press-issue img { width: 100%; height: auto; border-radius: 8px; margin-bottom: 24px; }
 .monthly-press-issue h2 { font-size: 25px; line-height: 1.25; font-weight: 750; margin-bottom: 12px; }
 .monthly-press-issue p { color: var(--muted-ink); line-height: 1.7; margin-bottom: 18px; }

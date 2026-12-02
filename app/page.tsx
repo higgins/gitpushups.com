@@ -33,7 +33,7 @@ export default async function LandingPage({ searchParams }: { searchParams?: { s
     <InstallationSection />
     <WhyItWorksSection />
     <ProgressSection />
-    <CommunitySection latestUpdate={{ title: 'The Monthly Press: October 2026', href: '/monthly-press/october-2026', image: '/newsletter-assets/2026-10/assets/banner-halloween.png' }} />
+    <CommunitySection latestUpdate={{ title: 'The Monthly Press: November 2026', href: '/monthly-press/november-2026', image: '/newsletter-assets/2026-11/assets/banner-november.png' }} />
     <FaqSection />
   </main>
   </LandingExperience>
